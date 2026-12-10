@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cute as a Cupcake | Christina Wright</title>
+<meta name="description" content="A two-year digital marketing campaign for Cute as a Cupcake, built by Christina Wright and her team for the Digital Marketing Competition.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<style>
+  .project-hero-media {
+    margin-top: 2rem;
+    border: 1.5px solid var(--navy);
+    max-width: 760px;
+  }
+  .project-hero-media img { width: 100%; display: block; }
+  .two-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2.5rem;
+    align-items: start;
+  }
+  .star-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.1rem;
+    margin: 1.5rem 0 0;
+  }
+  .star-box {
+    border: 1.5px solid var(--navy);
+    padding: 1rem 1.1rem;
+  }
+  .star-box .star-label {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    color: var(--navy);
+    display: block;
+    margin-bottom: 0.35rem;
+  }
+  .star-box p { font-size: 0.95rem; margin: 0; }
+  .project-section { margin-top: 3rem; max-width: 70ch; }
+  .project-section h2 { font-size: 1.5rem; margin-bottom: 0.6rem; }
+  .project-section ul { list-style: disc; padding-left: 1.2rem; margin-bottom: 1em; }
+  .project-section li { margin-bottom: 0.45rem; }
+  .slide-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+  }
+  .slide-grid img, .deck-frame { border: 1.5px solid var(--navy); width: 100%; display: block; }
+  figure { margin: 0; }
+  figcaption {
+    font-size: 0.85rem;
+    color: var(--navy-soft);
+    margin-top: 0.5rem;
+  }
+  .video-wrap {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    max-width: 800px;
+    border: 1.5px solid var(--navy);
+    margin: 1.25rem 0 2rem;
+  }
+  .video-wrap iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .deck-frame { height: 560px; background: var(--cream-deep); }
+  @media (max-width: 720px) {
+    .two-col, .slide-grid { grid-template-columns: 1fr; }
+    .star-grid { grid-template-columns: 1fr; }
+    .deck-frame { height: 380px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a href="../index.html" class="site-title">Christina Wright</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Open or close the menu">
+    <label for="nav-toggle" class="nav-toggle-label">Menu</label>
+    <ul class="site-nav">
+      <li><a href="../index.html">Home</a></li>
+      <li><a href="../portfolio.html" class="active">Portfolio</a></li>
+      <li><a href="../about.html">About</a></li>
+      <li><a href="../resume.html">Resume</a></li>
+      <li><a href="../certificates.html">Certificates</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero" style="padding-bottom: 1rem;">
+    <div class="wrap">
+      <span class="tag">Digital Marketing Competition</span>
+      <h1 style="font-size: clamp(2.1rem, 4.5vw, 3.2rem);">Cute as a Cupcake</h1>
+      <p class="lede">
+        A two-year digital marketing campaign for a cupcake business, built to place its cupcake
+        vending machines in 15 or more Chicagoland locations.
+      </p>
+
+      <figure class="project-hero-media">
+        <img src="../images/cupcake/cupcake-title.jpg" alt="Title slide of our Cute as a Cupcake digital marketing competition presentation: Two Markets. One Sweet Opportunity.">
+      </figure>
+
+      <div class="star-grid">
+        <div class="star-box">
+          <span class="star-label">Situation</span>
+          <p>Cute as a Cupcake was putting its bets on cupcake vending machines and needed a plan to fill them with customers.</p>
+        </div>
+        <div class="star-box">
+          <span class="star-label">Task</span>
+          <p>Research the right audiences, then build a two-year digital campaign with a $250,000 budget.</p>
+        </div>
+        <div class="star-box">
+          <span class="star-label">Action</span>
+          <p>Our team split the work. I researched the markets, ran a survey, and built the first four slides.</p>
+        </div>
+        <div class="star-box">
+          <span class="star-label">Result</span>
+          <p>We delivered a full two-year plan for two markets, with ads, budget and measurable goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding-top: 0.5rem;">
+    <div class="wrap">
+
+      <div class="project-section">
+        <h2>The Problem</h2>
+        <p>
+          Cute as a Cupcake launched in 2015 and sells through a retail shop, food trucks, a mobile
+          cart, an online store and wholesale. Its newest bet is cupcake vending machines. The
+          cupcakes have a 30-day shelf life, and they sell faster in busy, high-profile spots than
+          they do in the retail shop.
+        </p>
+        <p>
+          The case asked our team to find the right audiences for both the end customer and the
+          business side of the market. We then had to build a two-year digital campaign that
+          drives awareness, leads and sales, with a goal of at least 15 locations in Chicagoland.
+          The budget was $250,000. The case came from the Digital Marketing Competition, and I
+          worked on it in my MKTG 443 Digital Marketing class.
+        </p>
+      </div>
+
+      <div class="project-section">
+        <h2>The Recommendation</h2>
+        <p>
+          We recommended speaking to two markets with two different campaigns, under the idea
+          "Two Markets. One Sweet Opportunity."
+        </p>
+        <ul>
+          <li><strong>The Sweet Life (consumers):</strong> put vending machines in luxury salons, nail studios and boutique shopping centers, where people already treat themselves.</li>
+          <li><strong>Sweeten Their Day (businesses):</strong> rent vending machines with sponsored cupcakes to hospitals, corporations and universities as a fun way to show employee appreciation, instead of regular catering.</li>
+        </ul>
+        <p>
+          To reach each group, we planned Meta ads and partner videos for consumers and LinkedIn
+          ads and a business landing page for companies. Both sides tied back to QR codes, email
+          marketing and a clear way to track results. The $250,000 budget was split by year,
+          with business partnerships first in 2028 and consumer growth first in 2029. Our main
+          goal was 15 or more permanent placements by the end of 2029.
+        </p>
+      </div>
+
+      <div class="project-section">
+        <h2>My Role</h2>
+        <p>
+          Our team had four members. I built slides 1 to 4, which set up the whole pitch. On those
+          slides I:
+        </p>
+        <ul>
+          <li>Found the market statistics, including Chicago's population, the number of salons, hospitals, colleges and schools, and employee recognition research from SHRM and Gallup.</li>
+          <li>Built and analyzed a survey of 40 people in the Lawrence, KS area. It found that 72% would buy a cupcake from a vending machine.</li>
+          <li>Wrote the content and designed the slides.</li>
+          <li>Presented those slides.</li>
+        </ul>
+      </div>
+
+      <div class="project-section">
+        <h2>My Process</h2>
+        <p>
+          We started as a team by brainstorming who would buy cupcakes, and why. We wanted a
+          creative approach instead of the usual one. The idea that stuck was appreciation. A
+          vending machine of cupcakes is a more fun way for an employer to say thank you than
+          regular catering, and that gave us our business market. For consumers, we looked at
+          places where people are already treating themselves. After that, we split up the work
+          and each of us took our own sections.
+        </p>
+      </div>
+
+      <div class="project-section">
+        <h2>My Slides</h2>
+        <p>Two of the slides I built, one for each market.</p>
+      </div>
+      <div class="slide-grid" style="max-width: 1000px;">
+        <figure>
+          <img src="../images/cupcake/cupcake-consumer-strategy.jpg" alt="Consumer Strategy slide showing the treat yourself consumer, market opportunity figures, and survey results">
+          <figcaption>Consumer strategy: who the consumer is, the size of the market, and our survey results.</figcaption>
+        </figure>
+        <figure>
+          <img src="../images/cupcake/cupcake-business-strategy.jpg" alt="Business Strategy slide showing the employee appreciation buyer and Chicagoland market opportunity figures">
+          <figcaption>Business strategy: the employee appreciation buyer and the Chicagoland market.</figcaption>
+        </figure>
+      </div>
+
+      <div class="project-section">
+        <h2>The Result</h2>
+        <p>
+          Our team delivered a complete two-year campaign plan: research on both markets, a
+          campaign for each, paid and owned media, a 24-month budget, and the measures we would
+          use to track success.
+        </p>
+      </div>
+
+      <div class="project-section">
+        <h2>What I Would Do Differently</h2>
+        <p>
+          I would take the campaign national instead of staying focused on Chicagoland. The case
+          encouraged teams to think beyond that market, and I think there was room to. I would
+          also put more emphasis on the digital marketing side of the plan.
+        </p>
+      </div>
+
+      <div class="project-section" style="max-width: none;">
+        <h2>Full Presentation</h2>
+        <p style="max-width: 70ch;">Watch our presentation, then scroll through the full 15 slides below.</p>
+        <div class="video-wrap">
+          <iframe src="https://www.youtube-nocookie.com/embed/LYTXJw3LvBA" title="Cute as a Cupcake presentation video" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <object class="deck-frame" data="../Cute-as-a-Cupcake-Presentation.pdf" type="application/pdf" aria-label="Cute as a Cupcake full presentation">
+          <p style="padding: 1rem;">Your browser can't show the presentation here. Use the button below to open it.</p>
+        </object>
+        <div class="btn-row">
+          <a href="https://youtu.be/LYTXJw3LvBA" class="btn btn-primary" target="_blank" rel="noopener">Watch on YouTube</a>
+          <a href="../Cute-as-a-Cupcake-Presentation.pdf" class="btn btn-secondary" target="_blank" rel="noopener">Open the Slides (PDF)</a>
+          <a href="../portfolio.html" class="btn btn-secondary">Back to Portfolio</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="footer-note">&copy; 2026 Christina Wright</p>
+    <ul class="footer-links">
+      <li><a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=christinawright745@gmail.com&amp;su=Hello%20Christina" target="_blank" rel="noopener">Email</a></li>
+      <li><a href="https://www.linkedin.com/in/christina-m-wright745" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+
+</body>
+</html>
